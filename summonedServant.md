@@ -3,3 +3,5 @@ The summonedServant program is a driver for all other projects I've written - it
 When first running summonedServant, use the _**help**_ command to see what it can do:
 [[/images/summonedServant/summonedServant-help.png|help]]
 
+When starting combat, you'll want to take initiative. When prompted for what you'd like to do, type **_take_**:
+[[/images/summonedServant/summonedServant-take.png|take]]
