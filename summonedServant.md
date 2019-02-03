@@ -1,7 +1,12 @@
 The summonedServant program is a driver for all other projects I've written - it is a tool for Dungeon Masters to quickly take and reference initiative with individual combatant health, armor class, and notes. It can also very quickly look up spells, roll dice, save and load state. It also has the ability to look up generic information, although this feature is not quite as clean.
-
+# Help
 When first running summonedServant, use the _**help**_ command to see what it can do:
 [[/images/summonedServant/summonedServant-help.png|help]]
 
+# Initiative
+## take
 When starting combat, you'll want to take initiative. When prompted for what you'd like to do, type **_take_**:
 [[/images/summonedServant/summonedServant-take.png|take]]
+
+Note that only name and initiative are required for this - if you leave out armor class or health, AC will output as NA and HP will default as 0; you can still use this as when damage occurs, HP will go negative so you can still see how much damage a unit has taken.
+
