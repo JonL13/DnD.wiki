@@ -23,6 +23,13 @@ When one or more combatants take damage, you can use the **_damage_** command to
 [[/images/summonedServant/summonedServant-damage.png|damage]]
 
 ## remove
-After Amondus kills the soldiers, you will want to remove them from the initiative list. To do this, type remove [combatant name] [another combatant name]
+After Amondus kills the soldiers, you will want to remove them from the initiative list. To do this, type _**remove [combatant name] [another combatant name]**_
 
 [[/images/summonedServant/summonedServant-remove.png|remove]]
+
+## change
+After losing his allies, the ArchWizard will probably cast invisibility. Theren will want to wait until after his turn to try and figure out where he is, so he will want to hold his action. To do this, use the **_change_** command.
+
+change [combatant name] [new initiative]
+
+[[/images/summonedServant/summonedServant-change.png|change]]
