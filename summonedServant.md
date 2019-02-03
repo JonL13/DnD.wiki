@@ -28,7 +28,7 @@ After Amondus kills the soldiers, you will want to remove them from the initiati
 [[/images/summonedServant/summonedServant-remove.png|remove]]
 
 ## change
-After losing his allies, the ArchWizard will probably cast invisibility. Theren will want to wait until after his turn to try and figure out where he is, so he will want to hold his action. To do this, use the **_change_** command.
+After losing his allies, the ArchWizard will probably cast invisibility. Theren will want to wait until after ArchWizard's turn to try and figure out where he is, so he will want to hold his action. To do this, use the **_change_** command.
 
 _**change [combatant name] [new initiative]**_
 
