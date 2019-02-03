@@ -33,3 +33,10 @@ After losing his allies, the ArchWizard will probably cast invisibility. Theren 
 _**change [combatant name] [new initiative]**_
 
 [[/images/summonedServant/summonedServant-change.png|change]]
+
+## note
+After all this, Amondus hexes the ArchWizard so that he had disadvantage on charisma rolls. You can add a _**note**_ to the ArchWizard to note this:
+
+**_note [combatant name] [text]_**
+
+[[/images/summonedServant/summonedServant-note.png|note]
