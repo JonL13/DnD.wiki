@@ -39,4 +39,4 @@ After all this, Amondus hexes the ArchWizard so that he had disadvantage on char
 
 **_note [combatant name] [text]_**
 
-[[/images/summonedServant/summonedServant-note.png|note]
+[[/images/summonedServant/summonedServant-note.png|note]]
