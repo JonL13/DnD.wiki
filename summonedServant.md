@@ -10,3 +10,6 @@ When starting combat, you'll want to take initiative. When prompted for what you
 
 Note that only name and initiative are required for this - if you leave out armor class or health, AC will output as NA and HP will default as 0; you can still use this as when damage occurs, HP will go negative so you can still see how much damage a unit has taken.
 
+## list
+After taking initiative, you will want to see initiative. Type the command **_list_**:
+[[/images/summonedServant/summonedServant-list.png|list]]
